@@ -1,0 +1,11 @@
+langchain
+langchain-community
+openai
+requests
+pandas
+numpy
+matplotlib
+apscheduler
+jinja2
+python-dotenv
+reportlab
